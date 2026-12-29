@@ -4,7 +4,7 @@ on:
   schedule:
     # GitHub folosește ora UTC. 5–20 UTC acoperă 08:00–22:00 ora României
     # (iarna 07–22, vara 08–23); scriptul trimite notificări doar între 08 și 22.
-    - cron: "7 5-20 * * 1-5"
+    - cron: "7,37 5-20 * * 1-5"
     # în weekend doar actualizează știrile din aplicație, fără notificări
     - cron: "17 7,12,17 * * 0,6"
   workflow_dispatch:
