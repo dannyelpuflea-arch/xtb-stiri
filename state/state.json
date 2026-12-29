@@ -8,12 +8,17 @@
   "1e0611ec0ac5",
   "61fe757c0bd3",
   "c6dba45d606d",
-  "38bce59097a5"
+  "38bce59097a5",
+  "ab116656be83",
+  "6335ecc738ac",
+  "ec110078bafa",
+  "9efd8eaa97d7"
  ],
  "ultima_dimineata": "2026-12-29",
  "alerte_init": "2026-12-29T15:40+02:00",
  "alerte_trimise": [
   "h1|EURRON|2026-12-29T10:00Z",
+  "h1|GOLD|2026-12-29T11:00Z",
   "h1|INTC|2026-12-28T18:30Z",
   "h1|USDRON|2026-12-14T20:00Z",
   "m30|BRENT|2026-12-29T11:00Z",
@@ -31,6 +36,6 @@
   "zi|MSCIW|2026-12-21",
   "zi|SPX|2026-12-24"
  ],
- "ultima_ora": "2026-12-29 15",
- "ultima_rulare": "2026-12-29T15:40+02:00"
+ "ultima_ora": "2026-12-29 16",
+ "ultima_rulare": "2026-12-29T16:50+02:00"
 }
