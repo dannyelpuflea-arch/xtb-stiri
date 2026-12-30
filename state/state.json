@@ -41,12 +41,14 @@
   "b8ea1ae48f98",
   "fd4b4f4e98df",
   "95d7c0dba1f5",
-  "afc08a7ef38f"
+  "afc08a7ef38f",
+  "6497ee21e8c1"
  ],
  "ultima_dimineata": "2026-12-30",
  "alerte_init": "2026-12-29T15:40+02:00",
  "alerte_trimise": [
   "h1|DXY|2026-12-29T12:00Z",
+  "h1|EURGBP|2026-12-30T12:00Z",
   "h1|EURRON|2026-12-29T10:00Z",
   "h1|EURUSD|2026-12-29T15:00Z",
   "h1|GBPUSD|2026-12-29T16:00Z",
@@ -81,7 +83,7 @@
   "zi|MSCIW|2026-12-21",
   "zi|SPX|2026-12-24"
  ],
- "ultima_ora": "2026-12-30 14",
- "ultima_rulare": "2026-12-30T14:13+02:00",
+ "ultima_ora": "2026-12-30 15",
+ "ultima_rulare": "2026-12-30T15:34+02:00",
  "ultima_seara": "2026-12-29"
 }
